@@ -1,0 +1,141 @@
+body {
+    text-align: center;
+    font-family: Lato, Tahoma, sans-serif;
+    background-color: #EFF1ED;
+    color: #0D080C;
+}
+
+#header {
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+}
+
+#header h1 {
+    width: 50%;
+    text-align: left;
+    padding-left: 3%;
+}
+
+#primary_nav {
+    width: 50%;
+    text-align: right;
+    font-size: 20px;
+    padding-right: 3%;
+}
+
+#primary_nav li {
+    text-decoration: none;
+    display: inline;
+    padding-right: 3%;
+}
+
+#primary_nav li a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 1%;
+    border-top: 2px solid #261B26;
+    border-bottom: 2px solid #261B26;
+    border-radius: 5px;
+}
+
+#primary_nav a:link {
+    color: #261B26;
+}
+
+#primary_nav a:visited {
+    color: #261B26;
+}
+
+#primary_nav a:hover {
+    background-color: rgba(38, 27, 38, 0.85);
+    color: #4C8C42;
+}
+
+#mission {
+    background-image: url(images/banner.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: bottom;
+    padding-top: 6%;
+    padding-bottom: 6%;
+    margin-bottom: 0.5%;
+    margin-top: 0.5%;
+    display: flex;
+    justify-content: center;
+}
+
+#mission_statement {
+    background-color: rgba(13, 8, 12, 0.85);
+    width: 90%;
+    border-radius: 10px;
+}
+
+#mission_statement h2 {
+    color: #D6F2CE;
+    width: 100%;
+}
+
+#gameguides {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 1%;
+}
+
+#gameguides a {
+    padding: 5%;
+    font-size: 16px;
+}
+
+#gameguides a:link {
+    text-decoration: none;
+    color: #261B26;
+    background-color: rgba(58, 89, 50, .5);
+    border-radius: 5px;
+}
+
+#gameguides a:visited {
+    color: #261B26;
+    background-color: rgba(58, 89, 50, .5);
+}
+
+#gameguides a:hover {
+    text-decoration: nonee;
+    background-color: rgba(38, 27, 38, 0.85);
+    color: #4C8C42
+}
+
+#staff_section {
+    text-align: center;
+    background-color: #0D080C;
+    color: #D6F2CE;
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+
+#staff {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#staff img {
+    border: 1px solid #D6F2CE;
+}
+
+#footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 1%;
+}
+
+#flex {
+    width: 100%;
+}
+
+#flex a {
+    text-decoration: none;
+    color: #261B26;
+}
